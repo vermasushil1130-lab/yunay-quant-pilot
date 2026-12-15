@@ -1217,10 +1217,10 @@ export default function AppWrapper() {
           .blinking-title { animation: title-blink-colors 1.5s linear infinite; font-size: 26px !important; text-transform: uppercase; letter-spacing: 0.5px; margin: 0; }
           div[style*="font-size: 13px"], div[style*="font-size: 14px"], div[style*="font-size: 16px"] { font-size: 20px !important; font-weight: 900 !important; line-height: 1.4 !important; }
           div[style*="font-size: 11px"], div[style*="font-size: 12px"] { font-size: 16px !important; font-weight: 700 !important; }
-          div[style*="gridTemplateColumns"] span { font-size: 18px !important; font-weight: 800 !important; letter-spacing: 0.3px !important; }
-          button { font-size: 16px !important; font-weight: 900 !important; letter-spacing: 0.4px !important; }
-          .log-box-red, .log-box-green, .log-box-yellow, .log-box-blue, .log-box-white, .log-box-default { padding: 12px 18px !important; border-radius: 6px !important; border: 1px solid transparent; background-color: transparent; font-size: 18px !important; line-height: 1.5 !important; }
-          .log-box-red span, .log-box-green span, .log-box-yellow span, .log-box-blue span, .log-box-white span, .log-box-default span { font-size: 18px !important; font-weight: 800 !important; }
+          div[style*="gridTemplateColumns"] span { font-size: 12px !important; font-weight: 600 !important; letter-spacing: 0.2px !important; }
+          button { font-size: 12px !important; font-weight: 700 !important; letter-spacing: 0.2px !important; }
+          .log-box-red, .log-box-green, .log-box-yellow, .log-box-blue, .log-box-white, .log-box-default { padding: 6px 10px !important; border-radius: 6px !important; border: 1px solid transparent; background-color: transparent; font-size: 12px !important; line-height: 1.4 !important; }
+          .log-box-red span, .log-box-green span, .log-box-yellow span, .log-box-blue span, .log-box-white span, .log-box-default span { font-size: 12px !important; font-weight: 600 !important; }
           @keyframes pulse { 0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.7); } 70% { transform: scale(1.05); box-shadow: 0 0 0 10px rgba(59, 130, 246, 0); } 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(59, 130, 246, 0); } }
           @keyframes box-glow-green { 0%, 100% { background-color: rgba(16, 185, 129, 0.25); border-color: #10b981; color: #10b981; } 50% { background-color: #10b981; border-color: #10b981; color: #000000; } }
           @keyframes box-glow-yellow { 0%, 100% { background-color: rgba(245, 158, 11, 0.25); border-color: #f59e0b; color: #f59e0b; } 50% { background-color: #f59e0b; border-color: #f59e0b; color: #000000; } }
@@ -1233,13 +1233,13 @@ export default function AppWrapper() {
           .log-box-red:not(.blink) { color: #ff4d4d !important; } .log-box-green:not(.blink) { color: #10b981 !important; } .log-box-blue:not(.blink) { color: #60a5fa !important; } .log-box-yellow:not(.blink) { color: #fbbf24 !important; } .log-box-white:not(.blink) { color: #ffffff !important; }
           .log-box-default { padding: 8px 12px; color: var(--text-main) !important; border: 1px solid transparent; background-color: transparent; }
           @keyframes scroll-left { 0% { transform: translateX(100%); } 100% { transform: translateX(-100%); } }
-          .disclaimer-wrap { position: fixed; bottom: 0; left: 0; width: 100%; background-color: #ef4444; padding: 8px 0; z-index: 9998; overflow: hidden; box-shadow: 0 -2px 10px rgba(0,0,0,0.5); }
-          .disclaimer-text { display: inline-block; white-space: nowrap; animation: scroll-left 25s linear infinite; color: white; font-size: 15px !important; font-weight: 800 !important; }
-          .bottom-nav { position: fixed; bottom: 32px; left: 0; width: 100%; background-color: var(--bg-card); border-top: 2px solid var(--border-main); display: flex; flex-wrap: nowrap; justify-content: flex-start; align-items: center; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; padding: 12px 8px; gap: 8px; z-index: 9999; box-shadow: 0 -5px 15px rgba(0,0,0,0.3); }
+          .disclaimer-wrap { position: fixed; bottom: 0; left: 0; width: 100%; background-color: #ef4444; padding: 5px 0; z-index: 9998; overflow: hidden; box-shadow: 0 -2px 10px rgba(0,0,0,0.5); }
+          .disclaimer-text { display: inline-block; white-space: nowrap; animation: scroll-left 25s linear infinite; color: white; font-size: 11px !important; font-weight: 700 !important; }
+          .bottom-nav { position: fixed; bottom: 26px; left: 0; width: 100%; background-color: var(--bg-card); border-top: 2px solid var(--border-main); display: flex; flex-wrap: nowrap; justify-content: flex-start; align-items: center; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; padding: 6px 6px; gap: 4px; z-index: 9999; box-shadow: 0 -5px 15px rgba(0,0,0,0.3); }
           .bottom-nav::-webkit-scrollbar { display: none; }
-          .nav-btn { background: transparent; border: none; color: #cbd5e1; display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: 15px !important; cursor: pointer; font-weight: 900; transition: all 0.2s ease; flex: 0 0 auto; min-width: 92px; padding: 4px 10px; white-space: nowrap; text-shadow: 0px 1px 2px rgba(0,0,0,0.8); }
-          .nav-btn.active { color: #10b981; transform: translateY(-3px); }
-          .nav-btn span { font-size: 24px !important; filter: grayscale(100%); opacity: 0.6; transition: all 0.2s ease; }
+          .nav-btn { background: transparent; border: none; color: #cbd5e1; display: flex; flex-direction: column; align-items: center; gap: 3px; font-size: 10px !important; cursor: pointer; font-weight: 700 !important; transition: all 0.2s ease; flex: 0 0 auto; min-width: 72px; padding: 3px 6px; white-space: nowrap; text-shadow: 0px 1px 2px rgba(0,0,0,0.8); }
+          .nav-btn.active { color: #10b981; transform: translateY(-2px); }
+          .nav-btn span { font-size: 16px !important; filter: grayscale(100%); opacity: 0.6; transition: all 0.2s ease; }
           .nav-btn.active span { filter: grayscale(0%); opacity: 1; transform: scale(1.1); }
           .nav-btn:hover { color: var(--text-main); }
           body, #root, .matrix-container, p, span, div, td, th, h1, h2, h3, h4, pre, code { user-select: text !important; -webkit-user-select: text !important; }
