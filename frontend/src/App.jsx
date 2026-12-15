@@ -1243,7 +1243,12 @@ export default function AppWrapper() {
           .nav-btn.active span { filter: grayscale(0%); opacity: 1; transform: scale(1.1); }
           .nav-btn:hover { color: var(--text-main); }
           body, #root, .matrix-container, p, span, div, td, th, h1, h2, h3, h4, pre, code { user-select: text !important; -webkit-user-select: text !important; }
-          html, body, #root { -webkit-overflow-scrolling: touch; overflow-x: auto; }
+          html, body, #root { -webkit-overflow-scrolling: touch; overflow-x: auto; font-size: 12px !important; }
+          .matrix-container h1 { font-size: 16px !important; }
+          .matrix-container h2 { font-size: 14px !important; }
+          .matrix-container h3 { font-size: 13px !important; }
+          .matrix-container h4 { font-size: 12px !important; }
+          .matrix-container p, .matrix-container label, .matrix-container input, .matrix-container select, .matrix-container td, .matrix-container th { font-size: 12px !important; }
           .enhanced-option-chain { height: 55vh !important; min-height: 350px; overflow: auto !important; background-color: var(--bg-card); border: 2px solid var(--border-main); border-radius: 8px; margin-bottom: 20px; position: relative; }
           .enhanced-option-chain table { border-collapse: separate !important; border-spacing: 0 !important; width: 100%; margin: 0 !important; }
           .enhanced-option-chain > div { height: 100% !important; overflow: visible !important; }
