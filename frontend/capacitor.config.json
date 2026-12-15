@@ -1,0 +1,9 @@
+{
+  "appId": "com.yunay.cryptoalgo",
+  "appName": "YUNAY QUANT PILOT",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  }
+}

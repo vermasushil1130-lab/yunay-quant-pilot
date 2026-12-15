@@ -1,0 +1,21 @@
+Fastapi
+uvicorn
+requests
+numpy
+aiohttp
+redis
+python-dotenv
+sqlalchemy
+pandas
+psycopg2-binary
+websockets
+cryptography
+jinja2
+google-auth
+
+# Quant Pilot dependencies
+pydantic>=2.7
+anthropic>=0.70
+MetaTrader5>=5.0.45; sys_platform == "win32"
+pytest>=8
+httpx>=0.27
