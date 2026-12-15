@@ -1235,12 +1235,15 @@ export default function AppWrapper() {
           @keyframes scroll-left { 0% { transform: translateX(100%); } 100% { transform: translateX(-100%); } }
           .disclaimer-wrap { position: fixed; bottom: 0; left: 0; width: 100%; background-color: #ef4444; padding: 8px 0; z-index: 9998; overflow: hidden; box-shadow: 0 -2px 10px rgba(0,0,0,0.5); }
           .disclaimer-text { display: inline-block; white-space: nowrap; animation: scroll-left 25s linear infinite; color: white; font-size: 15px !important; font-weight: 800 !important; }
-          .bottom-nav { position: fixed; bottom: 32px; left: 0; width: 100%; background-color: var(--bg-card); border-top: 2px solid var(--border-main); display: flex; justify-content: space-around; align-items: center; padding: 12px 0; z-index: 9999; box-shadow: 0 -5px 15px rgba(0,0,0,0.3); }
-          .nav-btn { background: transparent; border: none; color: #cbd5e1; display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: 16px !important; cursor: pointer; font-weight: 900; transition: all 0.2s ease; flex: 1; text-shadow: 0px 1px 2px rgba(0,0,0,0.8); }
+          .bottom-nav { position: fixed; bottom: 32px; left: 0; width: 100%; background-color: var(--bg-card); border-top: 2px solid var(--border-main); display: flex; flex-wrap: nowrap; justify-content: flex-start; align-items: center; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; padding: 12px 8px; gap: 8px; z-index: 9999; box-shadow: 0 -5px 15px rgba(0,0,0,0.3); }
+          .bottom-nav::-webkit-scrollbar { display: none; }
+          .nav-btn { background: transparent; border: none; color: #cbd5e1; display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: 15px !important; cursor: pointer; font-weight: 900; transition: all 0.2s ease; flex: 0 0 auto; min-width: 92px; padding: 4px 10px; white-space: nowrap; text-shadow: 0px 1px 2px rgba(0,0,0,0.8); }
           .nav-btn.active { color: #10b981; transform: translateY(-3px); }
           .nav-btn span { font-size: 24px !important; filter: grayscale(100%); opacity: 0.6; transition: all 0.2s ease; }
           .nav-btn.active span { filter: grayscale(0%); opacity: 1; transform: scale(1.1); }
           .nav-btn:hover { color: var(--text-main); }
+          body, #root, .matrix-container, p, span, div, td, th, h1, h2, h3, h4, pre, code { user-select: text !important; -webkit-user-select: text !important; }
+          html, body, #root { -webkit-overflow-scrolling: touch; overflow-x: auto; }
           .enhanced-option-chain { height: 55vh !important; min-height: 350px; overflow: auto !important; background-color: var(--bg-card); border: 2px solid var(--border-main); border-radius: 8px; margin-bottom: 20px; position: relative; }
           .enhanced-option-chain table { border-collapse: separate !important; border-spacing: 0 !important; width: 100%; margin: 0 !important; }
           .enhanced-option-chain > div { height: 100% !important; overflow: visible !important; }
